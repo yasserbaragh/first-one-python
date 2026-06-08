@@ -1,0 +1,148 @@
+Exercise 1:
+
+Tasks
+Create a variable bread_price and assign it the value 15.
+Create a variable quantity and assign it the value 6.
+Calculate the total cost and store it in total_price.
+Print the result.
+Create a variable money with the value 100.
+Check if you have enough money to pay.
+Print the result of the comparison.
+
+Exercise 2: 
+
+Tasks
+Create a variable balance with the value 1200.
+Create a variable recharge_price with the value 1000.
+Calculate the remaining balance after the recharge.
+Store it in remaining_balance.
+Check if the remaining balance is greater than 100.
+Print all results.
+
+Exercise 3: 
+
+
+Tasks
+Create three variables:
+math = 14
+python = 16
+database = 12
+Calculate the average grade.
+Store it in average.
+Check if the average is greater than or equal to 10.
+Print whether the student passed.
+
+
+Exercise 4:
+
+Tasks
+Create a variable distance = 55 (km).
+Create a variable consumption = 7 (liters per 100 km).
+Create a variable fuel_price = 45 (DA per liter).
+Calculate the liters consumed for the trip.
+Calculate the total fuel cost.
+Check if the cost is less than 200 DA.
+
+
+Exercise 5:
+
+Tasks
+Create a variable first_name containing your first name.
+Create a variable university containing your university name.
+Create a variable year containing "2026".
+
+Create a variable message by concatenating the strings:
+
+Hello, my name is ...
+I graduated from ...
+in ...
+Print the message.
+Print the length of the message using len().
+Check if the word "graduated" is inside the message.
+Convert the message to uppercase and print it.
+Expected Concepts
+String concatenation (+)
+len()
+Membership (in)
+String methods (upper())
+Final Challenge (Combining Everything)
+
+Create a program for a student who:
+
+Has a name.
+Has 3 grades.
+Calculates their average.
+Checks if they passed.
+Creates a congratulation message using strings.
+Prints the message only if they passed.
+
+
+
+Exercise 6: 
+
+A student wrote the following program to calculate the price of school supplies, but it contains several mistakes.
+
+Code
+1price = 250
+notebook-price = 120
+
+total = 1price + notebook-price
+
+money = 500
+
+can_buy = money => total
+
+print(total)
+print(can_buy)
+Tasks
+Find all invalid variable names.
+Fix the arithmetic expression if needed.
+Fix the comparison operator.
+Run the corrected program.
+Verify whether the student can buy the supplies.
+Hints
+Variable names cannot start with a number.
+Variable names cannot contain -.
+Python uses >=, not =>.
+Variable names should be clear and readable.
+Exercise 7: 
+
+A student wants to display information about an Algerian city, but the code contains several string-related mistakes.
+
+Code
+city = "'alger'"
+
+print(city[10])
+
+print(city.upper)
+
+print(city + 2026)
+
+print(city[0:20])
+
+print(city.lower())
+Tasks
+Identify the line that causes an index error.
+Fix it so that it accesses a valid character.
+Fix the uppercase conversion.
+Fix the concatenation problem.
+Explain why city[0:20] does not crash even though the string is shorter than 20 characters.
+Run the corrected program.
+Hints
+String indices start at 0.
+"Alger" has only 5 characters.
+String methods need parentheses.
+You cannot concatenate a string and an integer directly.
+
+Add these two lines and explain what happens:
+
+print(city[-1])
+print(city[-10])
+
+Questions:
+
+Which one works?
+Which one causes an error?
+Why?
+
+
