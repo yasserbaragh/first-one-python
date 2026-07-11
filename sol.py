@@ -19,7 +19,7 @@ print("Remaining balance:", remaining_balance)
 
 enough_money = remaining_balance > 100
 print("More than 100 DA left:", enough_money)
-Exercise 3 — University Grades
+Exercise 3 
 math = 14
 python_grade = 16
 database = 12
@@ -30,10 +30,10 @@ print("Average:", average)
 
 passed = average >= 10
 print("Passed:", passed)
-Exercise 4 — Fuel Cost for a Trip
+Exercise 4
 distance = 55
-consumption = 7      # liters per 100 km
-fuel_price = 45      # DA per liter
+consumption = 7      
+fuel_price = 45      
 
 liters_used = (distance * consumption) / 100
 
@@ -44,7 +44,7 @@ print("Total cost:", total_cost)
 
 cheap_trip = total_cost < 200
 print("Cost less than 200 DA:", cheap_trip)
-Exercise 5 — Graduation Announcement
+Exercise 5
 first_name = "Yasser"
 university = "USTHB"
 year = "2026"
@@ -62,8 +62,7 @@ print("Length:", len(message))
 print("Contains 'graduated':", "graduated" in message)
 
 print(message.upper())
-Exercise 6 — Debugging Variables, Arithmetic, and Comparisons
-Corrected Version
+Exercise 6 
 price = 250
 notebook_price = 120
 
@@ -75,15 +74,8 @@ can_buy = money >= total
 
 print(total)
 print(can_buy)
-Output
-370
-True
-Errors Found
-1price → variable names cannot start with a number.
-notebook-price → - is interpreted as subtraction.
-=> → Python uses >=.
-Exercise 7 — Debugging Strings
-Corrected Version
+
+Exercise 7 
 city = "Alger"
 
 print(city[2])
@@ -127,10 +119,7 @@ Python slices are safe. If the end index is larger than the string length, Pytho
 
 Result:
 
-Blida
-Bonus Solution
-print(city[-1])
-print(city[-10])
+Alger
 
 Output:
 
@@ -139,10 +128,10 @@ IndexError
 
 Explanation:
 
-B l i d a
+A l g e r
 0 1 2 3 4
 
-a d i l B
+r e g l A
 -1-2-3-4-5
 city[-1] means the last character → works.
 city[-10] is outside the valid range → raises an IndexError.

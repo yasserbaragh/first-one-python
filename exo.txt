@@ -1,10 +1,15 @@
 Exercise 1:
 
 Tasks
-Create a variable bread_price and assign it the value 15.
-Create a variable quantity and assign it the value 6.
-Calculate the total cost and store it in total_price.
+Create a variable bread_price and assign it 
+the value 15.
+Create a variable quantity and assign it the 
+value 6.
+Calculate the total cost and store it in 
+total_price.
 Print the result.
+
+
 Create a variable money with the value 100.
 Check if you have enough money to pay.
 Print the result of the comparison.
@@ -29,7 +34,8 @@ python = 16
 database = 12
 Calculate the average grade.
 Store it in average.
-Check if the average is greater than or equal to 10.
+Check if the average is greater than or equal to 
+10.
 Print whether the student passed.
 
 
@@ -47,25 +53,26 @@ Check if the cost is less than 200 DA.
 Exercise 5:
 
 Tasks
-Create a variable first_name containing your first name.
-Create a variable university containing your university name.
+Create a variable first_name containing your 
+first name.
+Create a variable university containing your 
+university name.
 Create a variable year containing "2026".
-
-Create a variable message by concatenating the strings:
-
+Create a variable message by concatenating 
+the strings:
 Hello, my name is ...
 I graduated from ...
 in ...
 Print the message.
 Print the length of the message using len().
-Check if the word "graduated" is inside the message.
+Check if the word "graduated" is inside 
+the message.
 Convert the message to uppercase and print it.
 Expected Concepts
 String concatenation (+)
 len()
 Membership (in)
 String methods (upper())
-Final Challenge (Combining Everything)
 
 Create a program for a student who:
 

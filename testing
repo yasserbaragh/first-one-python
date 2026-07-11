@@ -1,0 +1,11 @@
+city = "'alger'"
+
+print(city[10])
+
+print(city.upper)
+
+print(city + 2026)
+
+print(city[0:20])
+
+print(city.lower())
