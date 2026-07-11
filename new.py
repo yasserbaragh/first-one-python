@@ -1,1 +1,1 @@
-print("new program")
+print("new program new")
